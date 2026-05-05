@@ -1,7 +1,7 @@
 # kitai
 Personal AI tool kit
 
-## agent/[[DEV-AGENT].md](/agent/[DEV-AGENT].md)
+## instructions/[[DEV-AGENT].md](/agent/[DEV-AGENT].md)
 ### About
 This file is the developer agent's set of non-negotiable rules, up to 10 max (The less the better). They keep the agent's actions grounded and provide guidance in every step.
 ### Usage
